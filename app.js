@@ -413,25 +413,16 @@ function App() {
             <div className="panel-inner">
               <span className="subtitle-badge">ESTIMASI INVESTASI</span>
               <h1 className="view-title">Rate Card Jasa</h1>
-              <div className="table-wrapper">
-                <table className="rates-card-table">
-                  <thead>
-                    <tr>
-                      <th>Layanan</th>
-                      <th>Tarif Jasa</th>
-                      <th>Detail</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {rates.map((rate, idx) => (
-                      <tr key={idx}>
-                        <td className="col-service">{rate.service}</td>
-                        <td className="col-price">{rate.price}</td>
-                        <td className="col-details">{rate.details}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+              <div className="maintenance-box">
+                <i className="fa-solid fa-wrench maintenance-icon"></i>
+                <h3 className="maintenance-title">Sedang dalam Perbaikan</h3>
+                <p className="maintenance-desc">
+                  Informasi daftar harga dan rate card jasa saat ini sedang dalam perbaikan dan pembaruan. Silakan hubungi langsung via WhatsApp untuk informasi tarif & penawaran khusus.
+                </p>
+                <a href="https://wa.me/6281779066855" target="_blank" rel="noopener noreferrer" className="action-btn btn-fill maintenance-btn">
+                  <span>Hubungi via WhatsApp</span>
+                  <i className="fa-brands fa-whatsapp"></i>
+                </a>
               </div>
             </div>
           </div>
