@@ -212,7 +212,7 @@ function App() {
   const satellites = [
     { id: "home", label: "Beranda", icon: "fa-solid fa-house", cx: 200, cy: 200, x: 200, y: 65, direction: "top" },
     { id: "layanan", label: "Layanan", icon: "fa-solid fa-circle-nodes", cx: 200, cy: 200, x: 328, y: 158, direction: "right" },
-    { id: "karya", label: "Karya", icon: "fa-solid fa-briefcase", cx: 200, cy: 200, x: 279, y: 309, direction: "bottom" },
+    { id: "karya", label: "Galeri", icon: "fa-solid fa-briefcase", cx: 200, cy: 200, x: 279, y: 309, direction: "bottom" },
     { id: "biaya", label: "Rate Card", icon: "fa-solid fa-tags", cx: 200, cy: 200, x: 121, y: 309, direction: "left" },
     { id: "kontak", label: "Kontak", icon: "fa-solid fa-paper-plane", cx: 200, cy: 200, x: 72, y: 158, direction: "center" }
   ];
@@ -380,7 +380,7 @@ function App() {
             <div className="panel-inner full-width-panel-inner">
               <div className="panel-header-centered">
                 <span className="subtitle-badge">GALERI & PROYEK</span>
-                <h1 className="view-title">Karya Terpilih</h1>
+                <h1 className="view-title">Galeri Terpilih</h1>
               </div>
               <div className="grid-works">
                 {projects.map((item, idx) => (
